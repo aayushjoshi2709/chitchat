@@ -21,6 +21,9 @@
   },
   "homepage": "https://github.com/aayushjoshi2709/chitchat#readme",
   "dependencies": {
-    "concurrently": "^9.2.1"
+    "concurrently": "^9.2.5"
+  },
+  "engines": {
+    "node": ">=26"
   }
 }
